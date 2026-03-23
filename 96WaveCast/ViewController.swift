@@ -2,7 +2,7 @@
 //  ViewController.swift
 //  96WaveCast
 //
-//  Created by Роман Главацкий on 26.02.2026.
+//  Created by Klara Mu on 26.02.2026.
 //
 
 import UIKit

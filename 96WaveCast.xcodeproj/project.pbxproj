@@ -3,33 +3,111 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		746C1A3D2F715CB100F44B30 /* ConditionBox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A072F715CB100F44B30 /* ConditionBox.swift */; };
+		746C1A3E2F715CB100F44B30 /* FilterChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A082F715CB100F44B30 /* FilterChip.swift */; };
+		746C1A3F2F715CB100F44B30 /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A092F715CB100F44B30 /* StatCard.swift */; };
+		746C1A402F715CB100F44B30 /* StatItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A0A2F715CB100F44B30 /* StatItem.swift */; };
+		746C1A412F715CB100F44B30 /* WaveCardModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A0B2F715CB100F44B30 /* WaveCardModifier.swift */; };
+		746C1A422F715CB100F44B30 /* AppActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A0D2F715CB100F44B30 /* AppActions.swift */; };
+		746C1A432F715CB100F44B30 /* AppLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A0E2F715CB100F44B30 /* AppLinks.swift */; };
+		746C1A442F715CB100F44B30 /* DateFormatter+WaveCast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A0F2F715CB100F44B30 /* DateFormatter+WaveCast.swift */; };
+		746C1A452F715CB100F44B30 /* WetsuitTip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A102F715CB100F44B30 /* WetsuitTip.swift */; };
+		746C1A462F715CB100F44B30 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A122F715CB100F44B30 /* AppRouter.swift */; };
+		746C1A472F715CB100F44B30 /* PersistenceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A132F715CB100F44B30 /* PersistenceManager.swift */; };
+		746C1A482F715CB100F44B30 /* PrivacyWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A142F715CB100F44B30 /* PrivacyWebView.swift */; };
+		746C1A492F715CB100F44B30 /* SaveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A152F715CB100F44B30 /* SaveService.swift */; };
+		746C1A4A2F715CB100F44B30 /* StartMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A162F715CB100F44B30 /* StartMainView.swift */; };
+		746C1A4B2F715CB100F44B30 /* AchievementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A182F715CB100F44B30 /* AchievementsView.swift */; };
+		746C1A4C2F715CB100F44B30 /* AddPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A192F715CB100F44B30 /* AddPlanView.swift */; };
+		746C1A4D2F715CB100F44B30 /* AddSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A1A2F715CB100F44B30 /* AddSessionView.swift */; };
+		746C1A4E2F715CB100F44B30 /* AddSpotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A1B2F715CB100F44B30 /* AddSpotView.swift */; };
+		746C1A4F2F715CB100F44B30 /* AnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A1C2F715CB100F44B30 /* AnalyticsView.swift */; };
+		746C1A502F715CB100F44B30 /* BoardsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A1D2F715CB100F44B30 /* BoardsView.swift */; };
+		746C1A512F715CB100F44B30 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A1E2F715CB100F44B30 /* DashboardView.swift */; };
+		746C1A522F715CB100F44B30 /* DesiredConditionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A1F2F715CB100F44B30 /* DesiredConditionsView.swift */; };
+		746C1A532F715CB100F44B30 /* EditSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A202F715CB100F44B30 /* EditSessionView.swift */; };
+		746C1A542F715CB100F44B30 /* EditSpotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A212F715CB100F44B30 /* EditSpotView.swift */; };
+		746C1A552F715CB100F44B30 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A222F715CB100F44B30 /* HomeView.swift */; };
+		746C1A562F715CB100F44B30 /* JournalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A232F715CB100F44B30 /* JournalView.swift */; };
+		746C1A572F715CB100F44B30 /* MoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A242F715CB100F44B30 /* MoreView.swift */; };
+		746C1A582F715CB100F44B30 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A252F715CB100F44B30 /* OnboardingView.swift */; };
+		746C1A592F715CB100F44B30 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A262F715CB100F44B30 /* RootView.swift */; };
+		746C1A5A2F715CB100F44B30 /* SessionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A272F715CB100F44B30 /* SessionDetailView.swift */; };
+		746C1A5B2F715CB100F44B30 /* SessionsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A282F715CB100F44B30 /* SessionsListView.swift */; };
+		746C1A5C2F715CB100F44B30 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A292F715CB100F44B30 /* SettingsView.swift */; };
+		746C1A5D2F715CB100F44B30 /* SpotDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A2A2F715CB100F44B30 /* SpotDetailView.swift */; };
+		746C1A5E2F715CB100F44B30 /* SpotsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A2B2F715CB100F44B30 /* SpotsView.swift */; };
+		746C1A5F2F715CB100F44B30 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A2C2F715CB100F44B30 /* StatsView.swift */; };
+		746C1A602F715CB100F44B30 /* SurfPlansView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A2D2F715CB100F44B30 /* SurfPlansView.swift */; };
+		746C1A612F715CB100F44B30 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A2F2F715CB100F44B30 /* AppDelegate.swift */; };
+		746C1A622F715CB100F44B30 /* Color+WaveCast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A312F715CB100F44B30 /* Color+WaveCast.swift */; };
+		746C1A632F715CB100F44B30 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A322F715CB100F44B30 /* ContentView.swift */; };
+		746C1A642F715CB100F44B30 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A382F715CB100F44B30 /* Models.swift */; };
+		746C1A652F715CB100F44B30 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A392F715CB100F44B30 /* SceneDelegate.swift */; };
+		746C1A662F715CB100F44B30 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A3A2F715CB100F44B30 /* ViewController.swift */; };
+		746C1A672F715CB100F44B30 /* WaveCastViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 746C1A3B2F715CB100F44B30 /* WaveCastViewModel.swift */; };
+		746C1A682F715CB100F44B30 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 746C1A302F715CB100F44B30 /* Assets.xcassets */; };
+		746C1A6A2F715CB100F44B30 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 746C1A352F715CB100F44B30 /* LaunchScreen.storyboard */; };
+		746C1A6B2F715CB100F44B30 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 746C1A372F715CB100F44B30 /* Main.storyboard */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		6154A39D0799CC1D34E19480 /* Pods-96WaveCast.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-96WaveCast.release.xcconfig"; path = "Target Support Files/Pods-96WaveCast/Pods-96WaveCast.release.xcconfig"; sourceTree = "<group>"; };
+		746C1A072F715CB100F44B30 /* ConditionBox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConditionBox.swift; sourceTree = "<group>"; };
+		746C1A082F715CB100F44B30 /* FilterChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterChip.swift; sourceTree = "<group>"; };
+		746C1A092F715CB100F44B30 /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCard.swift; sourceTree = "<group>"; };
+		746C1A0A2F715CB100F44B30 /* StatItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatItem.swift; sourceTree = "<group>"; };
+		746C1A0B2F715CB100F44B30 /* WaveCardModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveCardModifier.swift; sourceTree = "<group>"; };
+		746C1A0D2F715CB100F44B30 /* AppActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppActions.swift; sourceTree = "<group>"; };
+		746C1A0E2F715CB100F44B30 /* AppLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLinks.swift; sourceTree = "<group>"; };
+		746C1A0F2F715CB100F44B30 /* DateFormatter+WaveCast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DateFormatter+WaveCast.swift"; sourceTree = "<group>"; };
+		746C1A102F715CB100F44B30 /* WetsuitTip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WetsuitTip.swift; sourceTree = "<group>"; };
+		746C1A122F715CB100F44B30 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		746C1A132F715CB100F44B30 /* PersistenceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceManager.swift; sourceTree = "<group>"; };
+		746C1A142F715CB100F44B30 /* PrivacyWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyWebView.swift; sourceTree = "<group>"; };
+		746C1A152F715CB100F44B30 /* SaveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveService.swift; sourceTree = "<group>"; };
+		746C1A162F715CB100F44B30 /* StartMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartMainView.swift; sourceTree = "<group>"; };
+		746C1A182F715CB100F44B30 /* AchievementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsView.swift; sourceTree = "<group>"; };
+		746C1A192F715CB100F44B30 /* AddPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddPlanView.swift; sourceTree = "<group>"; };
+		746C1A1A2F715CB100F44B30 /* AddSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddSessionView.swift; sourceTree = "<group>"; };
+		746C1A1B2F715CB100F44B30 /* AddSpotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddSpotView.swift; sourceTree = "<group>"; };
+		746C1A1C2F715CB100F44B30 /* AnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsView.swift; sourceTree = "<group>"; };
+		746C1A1D2F715CB100F44B30 /* BoardsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardsView.swift; sourceTree = "<group>"; };
+		746C1A1E2F715CB100F44B30 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		746C1A1F2F715CB100F44B30 /* DesiredConditionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesiredConditionsView.swift; sourceTree = "<group>"; };
+		746C1A202F715CB100F44B30 /* EditSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditSessionView.swift; sourceTree = "<group>"; };
+		746C1A212F715CB100F44B30 /* EditSpotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditSpotView.swift; sourceTree = "<group>"; };
+		746C1A222F715CB100F44B30 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		746C1A232F715CB100F44B30 /* JournalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalView.swift; sourceTree = "<group>"; };
+		746C1A242F715CB100F44B30 /* MoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreView.swift; sourceTree = "<group>"; };
+		746C1A252F715CB100F44B30 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		746C1A262F715CB100F44B30 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		746C1A272F715CB100F44B30 /* SessionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionDetailView.swift; sourceTree = "<group>"; };
+		746C1A282F715CB100F44B30 /* SessionsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionsListView.swift; sourceTree = "<group>"; };
+		746C1A292F715CB100F44B30 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		746C1A2A2F715CB100F44B30 /* SpotDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotDetailView.swift; sourceTree = "<group>"; };
+		746C1A2B2F715CB100F44B30 /* SpotsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotsView.swift; sourceTree = "<group>"; };
+		746C1A2C2F715CB100F44B30 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		746C1A2D2F715CB100F44B30 /* SurfPlansView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurfPlansView.swift; sourceTree = "<group>"; };
+		746C1A2F2F715CB100F44B30 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		746C1A302F715CB100F44B30 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		746C1A312F715CB100F44B30 /* Color+WaveCast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+WaveCast.swift"; sourceTree = "<group>"; };
+		746C1A322F715CB100F44B30 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		746C1A332F715CB100F44B30 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		746C1A342F715CB100F44B30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		746C1A362F715CB100F44B30 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		746C1A382F715CB100F44B30 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		746C1A392F715CB100F44B30 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		746C1A3A2F715CB100F44B30 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		746C1A3B2F715CB100F44B30 /* WaveCastViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaveCastViewModel.swift; sourceTree = "<group>"; };
 		749387372F50209C00624469 /* 96WaveCast.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 96WaveCast.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AAB8A5BB9DC3C231FD274845 /* Pods-96WaveCast.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-96WaveCast.debug.xcconfig"; path = "Target Support Files/Pods-96WaveCast/Pods-96WaveCast.debug.xcconfig"; sourceTree = "<group>"; };
+		AC573443963C50F379789EED /* Pods_96WaveCast.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_96WaveCast.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		749387492F50209E00624469 /* Exceptions for "96WaveCast" folder in "96WaveCast" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 749387362F50209C00624469 /* 96WaveCast */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		749387392F50209C00624469 /* 96WaveCast */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				749387492F50209E00624469 /* Exceptions for "96WaveCast" folder in "96WaveCast" target */,
-			);
-			path = 96WaveCast;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		749387342F50209C00624469 /* Frameworks */ = {
@@ -42,11 +120,108 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1B43BF5349B04C92A40839F3 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				AAB8A5BB9DC3C231FD274845 /* Pods-96WaveCast.debug.xcconfig */,
+				6154A39D0799CC1D34E19480 /* Pods-96WaveCast.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		746C1A0C2F715CB100F44B30 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				746C1A072F715CB100F44B30 /* ConditionBox.swift */,
+				746C1A082F715CB100F44B30 /* FilterChip.swift */,
+				746C1A092F715CB100F44B30 /* StatCard.swift */,
+				746C1A0A2F715CB100F44B30 /* StatItem.swift */,
+				746C1A0B2F715CB100F44B30 /* WaveCardModifier.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		746C1A112F715CB100F44B30 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				746C1A0D2F715CB100F44B30 /* AppActions.swift */,
+				746C1A0E2F715CB100F44B30 /* AppLinks.swift */,
+				746C1A0F2F715CB100F44B30 /* DateFormatter+WaveCast.swift */,
+				746C1A102F715CB100F44B30 /* WetsuitTip.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		746C1A172F715CB100F44B30 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				746C1A122F715CB100F44B30 /* AppRouter.swift */,
+				746C1A132F715CB100F44B30 /* PersistenceManager.swift */,
+				746C1A142F715CB100F44B30 /* PrivacyWebView.swift */,
+				746C1A152F715CB100F44B30 /* SaveService.swift */,
+				746C1A162F715CB100F44B30 /* StartMainView.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		746C1A2E2F715CB100F44B30 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				746C1A182F715CB100F44B30 /* AchievementsView.swift */,
+				746C1A192F715CB100F44B30 /* AddPlanView.swift */,
+				746C1A1A2F715CB100F44B30 /* AddSessionView.swift */,
+				746C1A1B2F715CB100F44B30 /* AddSpotView.swift */,
+				746C1A1C2F715CB100F44B30 /* AnalyticsView.swift */,
+				746C1A1D2F715CB100F44B30 /* BoardsView.swift */,
+				746C1A1E2F715CB100F44B30 /* DashboardView.swift */,
+				746C1A1F2F715CB100F44B30 /* DesiredConditionsView.swift */,
+				746C1A202F715CB100F44B30 /* EditSessionView.swift */,
+				746C1A212F715CB100F44B30 /* EditSpotView.swift */,
+				746C1A222F715CB100F44B30 /* HomeView.swift */,
+				746C1A232F715CB100F44B30 /* JournalView.swift */,
+				746C1A242F715CB100F44B30 /* MoreView.swift */,
+				746C1A252F715CB100F44B30 /* OnboardingView.swift */,
+				746C1A262F715CB100F44B30 /* RootView.swift */,
+				746C1A272F715CB100F44B30 /* SessionDetailView.swift */,
+				746C1A282F715CB100F44B30 /* SessionsListView.swift */,
+				746C1A292F715CB100F44B30 /* SettingsView.swift */,
+				746C1A2A2F715CB100F44B30 /* SpotDetailView.swift */,
+				746C1A2B2F715CB100F44B30 /* SpotsView.swift */,
+				746C1A2C2F715CB100F44B30 /* StatsView.swift */,
+				746C1A2D2F715CB100F44B30 /* SurfPlansView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		746C1A3C2F715CB100F44B30 /* 96WaveCast */ = {
+			isa = PBXGroup;
+			children = (
+				746C1A0C2F715CB100F44B30 /* Components */,
+				746C1A112F715CB100F44B30 /* Helpers */,
+				746C1A172F715CB100F44B30 /* Router */,
+				746C1A2E2F715CB100F44B30 /* Views */,
+				746C1A2F2F715CB100F44B30 /* AppDelegate.swift */,
+				746C1A302F715CB100F44B30 /* Assets.xcassets */,
+				746C1A312F715CB100F44B30 /* Color+WaveCast.swift */,
+				746C1A322F715CB100F44B30 /* ContentView.swift */,
+				746C1A332F715CB100F44B30 /* Info.plist */,
+				746C1A352F715CB100F44B30 /* LaunchScreen.storyboard */,
+				746C1A372F715CB100F44B30 /* Main.storyboard */,
+				746C1A382F715CB100F44B30 /* Models.swift */,
+				746C1A392F715CB100F44B30 /* SceneDelegate.swift */,
+				746C1A3A2F715CB100F44B30 /* ViewController.swift */,
+				746C1A3B2F715CB100F44B30 /* WaveCastViewModel.swift */,
+			);
+			path = 96WaveCast;
+			sourceTree = "<group>";
+		};
 		7493872E2F50209C00624469 = {
 			isa = PBXGroup;
 			children = (
-				749387392F50209C00624469 /* 96WaveCast */,
+				746C1A3C2F715CB100F44B30 /* 96WaveCast */,
 				749387382F50209C00624469 /* Products */,
+				1B43BF5349B04C92A40839F3 /* Pods */,
+				D6D1869CDB4CAB137008F12D /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +233,14 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		D6D1869CDB4CAB137008F12D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				AC573443963C50F379789EED /* Pods_96WaveCast.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +248,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 7493874A2F50209E00624469 /* Build configuration list for PBXNativeTarget "96WaveCast" */;
 			buildPhases = (
+				7DC49F7640A6196DF1F6B897 /* [CP] Check Pods Manifest.lock */,
 				749387332F50209C00624469 /* Sources */,
 				749387342F50209C00624469 /* Frameworks */,
 				749387352F50209C00624469 /* Resources */,
@@ -73,12 +257,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				749387392F50209C00624469 /* 96WaveCast */,
-			);
 			name = 96WaveCast;
-			packageProductDependencies = (
-			);
 			productName = 96WaveCast;
 			productReference = 749387372F50209C00624469 /* 96WaveCast.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +278,7 @@
 				};
 			};
 			buildConfigurationList = 749387322F50209C00624469 /* Build configuration list for PBXProject "96WaveCast" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +286,6 @@
 				Base,
 			);
 			mainGroup = 7493872E2F50209C00624469;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 749387382F50209C00624469 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +300,115 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				746C1A682F715CB100F44B30 /* Assets.xcassets in Resources */,
+				746C1A6A2F715CB100F44B30 /* LaunchScreen.storyboard in Resources */,
+				746C1A6B2F715CB100F44B30 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		7DC49F7640A6196DF1F6B897 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-96WaveCast-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		749387332F50209C00624469 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				746C1A3D2F715CB100F44B30 /* ConditionBox.swift in Sources */,
+				746C1A3E2F715CB100F44B30 /* FilterChip.swift in Sources */,
+				746C1A3F2F715CB100F44B30 /* StatCard.swift in Sources */,
+				746C1A402F715CB100F44B30 /* StatItem.swift in Sources */,
+				746C1A412F715CB100F44B30 /* WaveCardModifier.swift in Sources */,
+				746C1A422F715CB100F44B30 /* AppActions.swift in Sources */,
+				746C1A432F715CB100F44B30 /* AppLinks.swift in Sources */,
+				746C1A442F715CB100F44B30 /* DateFormatter+WaveCast.swift in Sources */,
+				746C1A452F715CB100F44B30 /* WetsuitTip.swift in Sources */,
+				746C1A462F715CB100F44B30 /* AppRouter.swift in Sources */,
+				746C1A472F715CB100F44B30 /* PersistenceManager.swift in Sources */,
+				746C1A482F715CB100F44B30 /* PrivacyWebView.swift in Sources */,
+				746C1A492F715CB100F44B30 /* SaveService.swift in Sources */,
+				746C1A4A2F715CB100F44B30 /* StartMainView.swift in Sources */,
+				746C1A4B2F715CB100F44B30 /* AchievementsView.swift in Sources */,
+				746C1A4C2F715CB100F44B30 /* AddPlanView.swift in Sources */,
+				746C1A4D2F715CB100F44B30 /* AddSessionView.swift in Sources */,
+				746C1A4E2F715CB100F44B30 /* AddSpotView.swift in Sources */,
+				746C1A4F2F715CB100F44B30 /* AnalyticsView.swift in Sources */,
+				746C1A502F715CB100F44B30 /* BoardsView.swift in Sources */,
+				746C1A512F715CB100F44B30 /* DashboardView.swift in Sources */,
+				746C1A522F715CB100F44B30 /* DesiredConditionsView.swift in Sources */,
+				746C1A532F715CB100F44B30 /* EditSessionView.swift in Sources */,
+				746C1A542F715CB100F44B30 /* EditSpotView.swift in Sources */,
+				746C1A552F715CB100F44B30 /* HomeView.swift in Sources */,
+				746C1A562F715CB100F44B30 /* JournalView.swift in Sources */,
+				746C1A572F715CB100F44B30 /* MoreView.swift in Sources */,
+				746C1A582F715CB100F44B30 /* OnboardingView.swift in Sources */,
+				746C1A592F715CB100F44B30 /* RootView.swift in Sources */,
+				746C1A5A2F715CB100F44B30 /* SessionDetailView.swift in Sources */,
+				746C1A5B2F715CB100F44B30 /* SessionsListView.swift in Sources */,
+				746C1A5C2F715CB100F44B30 /* SettingsView.swift in Sources */,
+				746C1A5D2F715CB100F44B30 /* SpotDetailView.swift in Sources */,
+				746C1A5E2F715CB100F44B30 /* SpotsView.swift in Sources */,
+				746C1A5F2F715CB100F44B30 /* StatsView.swift in Sources */,
+				746C1A602F715CB100F44B30 /* SurfPlansView.swift in Sources */,
+				746C1A612F715CB100F44B30 /* AppDelegate.swift in Sources */,
+				746C1A622F715CB100F44B30 /* Color+WaveCast.swift in Sources */,
+				746C1A632F715CB100F44B30 /* ContentView.swift in Sources */,
+				746C1A642F715CB100F44B30 /* Models.swift in Sources */,
+				746C1A652F715CB100F44B30 /* SceneDelegate.swift in Sources */,
+				746C1A662F715CB100F44B30 /* ViewController.swift in Sources */,
+				746C1A672F715CB100F44B30 /* WaveCastViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		746C1A352F715CB100F44B30 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				746C1A342F715CB100F44B30 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		746C1A372F715CB100F44B30 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				746C1A362F715CB100F44B30 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		7493874B2F50209E00624469 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = AAB8A5BB9DC3C231FD274845 /* Pods-96WaveCast.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +416,37 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 96WaveCast/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "WaveCast!";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-6WaveCast";
+				PRODUCT_BUNDLE_IDENTIFIER = com.tra.w8v1c9st;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		7493874C2F50209E00624469 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6154A39D0799CC1D34E19480 /* Pods-96WaveCast.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +454,31 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 96WaveCast/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "WaveCast!";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.mycompany.-6WaveCast";
+				PRODUCT_BUNDLE_IDENTIFIER = com.tra.w8v1c9st;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
